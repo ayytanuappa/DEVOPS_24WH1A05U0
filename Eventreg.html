@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration Form</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+
+            background-image: url('https://media.istockphoto.com/id/479977238/photo/table-setting-for-an-event-party-or-wedding-reception.webp?a=1&b=1&s=612x612&w=0&k=20&c=lD47--Ufel2c0H5h2s_Gw2Qe5I1PYyJVsFVC0RAhaR0=');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .container{
+            width: 800px;
+            margin: auto;
+            padding: 25px;
+
+            background: rgba(255,255,255,0.95);
+
+            border: 8px solid;
+            border-image: linear-gradient(
+                45deg,
+                red,
+                orange,
+                yellow,
+                green,
+                blue,
+                indigo,
+                violet
+            ) 1;
+
+            border-radius: 20px;
+            box-shadow: 0px 0px 20px black;
+        }
+
+        h2{
+            text-align: center;
+            color: darkblue;
+            text-shadow: 2px 2px 5px gray;
+        }
+
+        table{
+            width: 100%;
+        }
+
+        td{
+            padding: 10px;
+            vertical-align: top;
+        }
+
+        input, select{
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #4CAF50;
+            border-radius: 8px;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"]{
+            width: auto;
+            transform: scale(1.2);
+            margin-right: 8px;
+        }
+
+        input:focus,
+        select:focus{
+            border-color: blue;
+            box-shadow: 0 0 8px skyblue;
+            outline: none;
+        }
+
+        .btn{
+            width: 100%;
+            padding: 12px;
+            font-size: 18px;
+            font-weight: bold;
+
+            background: linear-gradient(
+                to right,
+                #ff512f,
+                #dd2476
+            );
+
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .btn:hover{
+            transform: scale(1.03);
+            transition: 0.3s;
+        }
+
+        .section-title{
+            font-weight: bold;
+            color: darkred;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>🎉 Event Registration Form 🎉</h2>
+
+<form>
+
+<table>
+
+<tr>
+<td>First Name</td>
+<td><input type="text" required></td>
+</tr>
+
+<tr>
+<td>Last Name</td>
+<td><input type="text" required></td>
+</tr>
+
+<tr>
+<td>Gender</td>
+<td>
+<select required>
+<option value="">Select Gender</option>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>Participation Type</td>
+<td>
+<input type="radio" name="ptype" required> Student
+<input type="radio" name="ptype"> Professional
+<input type="radio" name="ptype"> Guest
+</td>
+</tr>
+
+<tr>
+<td>Interested Events</td>
+<td>
+<input type="checkbox"> Coding Contest<br><br>
+<input type="checkbox"> Workshop<br><br>
+<input type="checkbox"> Cultural Programs<br><br>
+<input type="checkbox"> Sports Activities
+</td>
+</tr>
+
+<tr>
+<td>Age</td>
+<td><input type="number" min="18" max="100" required></td>
+</tr>
+
+<tr>
+<td>Email</td>
+<td><input type="email" required></td>
+</tr>
+
+<tr>
+<td>Phone Number</td>
+<td><input type="tel" pattern="[0-9]{10}" required></td>
+</tr>
+
+<tr>
+<td>Address</td>
+<td><input type="text" required></td>
+</tr>
+
+<tr>
+<td>City</td>
+<td><input type="text" required></td>
+</tr>
+
+<tr>
+<td>State</td>
+<td><input type="text" required></td>
+</tr>
+
+<tr>
+<td>Country</td>
+<td><input type="text" required></td>
+</tr>
+
+<tr>
+<td>Pincode</td>
+<td><input type="text" pattern="[0-9]{6}" required></td>
+</tr>
+
+<tr>
+<td>College Name</td>
+<td><input type="text" required></td>
+</tr>
+
+<tr>
+<td>Course</td>
+<td><input type="text" required></td>
+</tr>
+
+<tr>
+<td>Food Preference</td>
+<td>
+<input type="radio" name="food" required> Vegetarian
+<input type="radio" name="food"> Non-Vegetarian
+</td>
+</tr>
+
+<tr>
+<td>Year of Study</td>
+<td><input type="text" required></td>
+</tr>
+
+<tr>
+<td>Occupation</td>
+<td><input type="text"></td>
+</tr>
+
+<tr>
+<td>Company Name</td>
+<td><input type="text"></td>
+</tr>
+
+<tr>
+<td>Emergency Contact Name</td>
+<td><input type="text" required></td>
+</tr>
+
+<tr>
+<td>Emergency Contact Phone</td>
+<td><input type="tel" pattern="[0-9]{10}" required></td>
+</tr>
+
+<tr>
+<td>Event Category</td>
+<td>
+<select required>
+<option value="">Select Category</option>
+<option>Technical</option>
+<option>Cultural</option>
+<option>Sports</option>
+<option>Workshop</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>Facilities Required</td>
+<td>
+<input type="checkbox"> Accommodation<br><br>
+<input type="checkbox"> Transport<br><br>
+<input type="checkbox"> Parking<br><br>
+<input type="checkbox"> Wi-Fi
+</td>
+</tr>
+
+<tr>
+<td>Payment Status</td>
+<td>
+<select required>
+<option value="">Select Status</option>
+<option>Paid</option>
+<option>Pending</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+<button type="submit" class="btn">Register Now</button>
+</td>
+</tr>
+
+</table>
+
+</form>
+
+</div>
+
+</body>
+</html>
